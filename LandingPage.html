@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>College Landing Page Demo with Bootstrap</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+  <style>
+    .hero-card {
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .form-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    footer {
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <a class="navbar-brand" href="#">Edu Future Institution</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Course</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Apply Online</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="container hero-card">
+    <div class="card text-center w-100">
+      <div class="card-body">
+        <h2>Welcome to our Institute Future EDU</h2>
+        <p>Your future begins here! Explore world-class opportunities.</p>
+        <button class="btn btn-success">Explore Courses</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Courses Section -->
+  <div class="container mt-4">
+    <div class="row">
+      <!-- Arts & Science -->
+      <div class="col-md-4 mb-3">
+        <div class="card text-center">
+          <div class="card-body">
+            <h5 class="card-title">Arts & Science</h5>
+            <p class="card-text">Creativity and exploration in academics.</p>
+            <button class="btn btn-success">Know More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Engineering -->
+      <div class="col-md-4 mb-3">
+        <div class="card text-center">
+          <div class="card-body">
+            <h5 class="card-title">Engineering</h5>
+            <p class="card-text">A 4-year degree course for future innovators.</p>
+            <button class="btn btn-success">Know More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotel Management -->
+      <div class="col-md-4 mb-3">
+        <div class="card text-center">
+          <div class="card-body">
+            <h5 class="card-title">Hotel Management</h5>
+            <p class="card-text">Master the art of hospitality and service.</p>
+            <button class="btn btn-success">Know More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admission Form -->
+  <div class="container form-section my-5">
+    <div class="card w-50">
+      <div class="card-header bg-primary text-white text-center">
+        <h4>Admission Form</h4>
+      </div>
+      <div class="card-body">
+        <form>
+          <!-- Alert box will be inserted here by JS -->
+          <div class="form-group">
+            <label for="studentName">Full Name</label>
+            <input type="text" class="form-control" id="studentName" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="studentEmail">Email address</label>
+            <input type="email" class="form-control" id="studentEmail" placeholder="Enter a valid email (e.g. name@example.com)" required>
+          </div>
+
+          <div class="form-group">
+            <label for="studentPhone">Contact Number</label>
+            <input type="tel" class="form-control" id="studentPhone" placeholder="Enter 10-digit phone number" 
+                   pattern="[0-9]{10}" maxlength="10" minlength="10" required>
+            <small class="form-text text-muted">Enter a 10-digit mobile number (digits only).</small>
+          </div>
+
+          <div class="form-group">
+            <label for="courseSelect">Select Course</label>
+            <select class="form-control" id="courseSelect" required>
+              <option>Engineering</option>
+              <option>Hotel Management</option>
+              <option>Arts & Science</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-success btn-block">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>📞 Contact us: +91-9876543210 | 📧 Email: info@futureedu.ac.in</p>
+    <p>&copy; 2025 Edu Future Institution. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS File Link -->
+  <script src="script.js"></script>
+</body>
+</html>
